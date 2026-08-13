@@ -17,5 +17,10 @@ A common stock tank size for raised bed gardens and a recommended size for a pla
 
 The color for the beds was selected with the eye dropper from planting beds at the Keeling Neighborhood Garden north of Downtown Tucson. The hex code for the color is 715f54 with the edge of the planting bed having a code of c4a390.
 
+_Update: Having 49 planting beds on a game board was too unwieldy. The board layout was changed to five planters that are the size of mini playing cards, with yield boxes above the planter to collect yield tokens (which are converted to harvest tokens if the plant in the planting bed survives to harvest)._
+
 ### Turn Indicator
 Turns in the game are one month in duration and are based on the Tohono O'odham planting calendar.
+
+### Monthly Yield
+A D6 is rolled by each player every turn to indicate the amount of rainfall for the month (based on historical averages) and the yield for the month is read off of the crop card and added to the yield box. Yields are based on the water needs for the specific plants at that phase in their growing cycle.
