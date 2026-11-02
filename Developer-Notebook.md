@@ -34,6 +34,7 @@ To have the most harvested _crop_ cards at the end of twelve turns (three years 
 ## Components
 * 72 _crop_ cards per player
   * Each _crop_ card has the name of a crop, a planting season, a harvest season, and the water needs (low, medium, or high)
+  * The mix of water needs is expected to be 48 low, 18 medium, and 6 high water use crops
 * 20 _utility water_ cards per player
   * If the player doesn't have a rainwater card in a planting plot, they must play a _utility water_ card (which may also be needed in response to an event)
   * Once a crop is harvested or dies, the associated _utility water_ card is discarded and can not be used again
